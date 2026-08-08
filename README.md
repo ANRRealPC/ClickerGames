@@ -1,2 +1,2 @@
-# ClickerGames
-Clicker 
+# My Random Games
+My Games
